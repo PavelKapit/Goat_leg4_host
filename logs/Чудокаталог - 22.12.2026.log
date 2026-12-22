@@ -1,0 +1,61 @@
+2026-12-22 12:24:32,744 [INFO] Catalog: 'Чудокаталог' — Date: 22.12.2026
+2026-12-22 12:24:32,745 [INFO] Output file: outputs/Чудокаталог - 22.12.2026.xlsx
+2026-12-22 12:24:32,745 [INFO] URL source: TARGET.txt
+2026-12-22 12:24:32,745 [INFO] Collection URL(s) to scrape: ['https://uk.representclo.com/collections/all']
+2026-12-22 12:24:32,745 [INFO] Collecting product URLs...
+2026-12-22 12:24:34,276 [INFO] Page 1: found 64 new product URLs (total 64)
+2026-12-22 12:24:36,200 [INFO] Page 2: found 57 new product URLs (total 121)
+2026-12-22 12:24:37,949 [INFO] Page 3: found 60 new product URLs (total 181)
+2026-12-22 12:24:39,656 [INFO] Page 4: found 60 new product URLs (total 241)
+2026-12-22 12:24:41,176 [INFO] Page 5: found 60 new product URLs (total 301)
+2026-12-22 12:24:43,015 [INFO] Page 6: found 60 new product URLs (total 361)
+2026-12-22 12:24:45,070 [INFO] Page 7: found 60 new product URLs (total 421)
+2026-12-22 12:24:47,067 [INFO] Page 8: found 60 new product URLs (total 481)
+2026-12-22 12:24:49,052 [INFO] Page 9: found 60 new product URLs (total 541)
+2026-12-22 12:24:51,066 [INFO] Page 10: found 60 new product URLs (total 601)
+2026-12-22 12:24:53,042 [INFO] Page 11: found 60 new product URLs (total 661)
+2026-12-22 12:24:55,044 [INFO] Page 12: found 60 new product URLs (total 721)
+2026-12-22 12:24:57,477 [INFO] Page 13: found 60 new product URLs (total 781)
+2026-12-22 12:24:59,137 [INFO] Page 14: found 60 new product URLs (total 841)
+2026-12-22 12:25:01,322 [INFO] Page 15: found 58 new product URLs (total 899)
+2026-12-22 12:25:03,484 [INFO] Page 16: found 60 new product URLs (total 959)
+2026-12-22 12:25:05,397 [INFO] Page 17: found 60 new product URLs (total 1019)
+2026-12-22 12:25:07,196 [INFO] Page 18: found 60 new product URLs (total 1079)
+2026-12-22 12:25:09,027 [INFO] Page 19: found 60 new product URLs (total 1139)
+2026-12-22 12:25:10,888 [INFO] Page 20: found 60 new product URLs (total 1199)
+2026-12-22 12:25:12,769 [INFO] Page 21: found 60 new product URLs (total 1259)
+2026-12-22 12:25:15,235 [INFO] Page 22: found 60 new product URLs (total 1319)
+2026-12-22 12:25:17,124 [INFO] Page 23: found 60 new product URLs (total 1379)
+2026-12-22 12:25:18,980 [INFO] Page 24: found 60 new product URLs (total 1439)
+2026-12-22 12:25:21,081 [INFO] Page 25: found 60 new product URLs (total 1499)
+2026-12-22 12:25:22,708 [INFO] Page 26: found 60 new product URLs (total 1559)
+2026-12-22 12:25:24,487 [INFO] Page 27: found 60 new product URLs (total 1619)
+2026-12-22 12:25:26,244 [INFO] Page 28: found 60 new product URLs (total 1679)
+2026-12-22 12:25:27,972 [INFO] Page 29: found 60 new product URLs (total 1739)
+2026-12-22 12:25:30,239 [INFO] Page 30: found 60 new product URLs (total 1799)
+2026-12-22 12:25:32,113 [INFO] Page 31: found 60 new product URLs (total 1859)
+2026-12-22 12:25:34,212 [INFO] Page 32: found 60 new product URLs (total 1919)
+2026-12-22 12:25:35,680 [INFO] Page 33: found 9 new product URLs (total 1928)
+2026-12-22 12:25:36,854 [INFO] Page 34: no new products — stopping pagination
+2026-12-22 12:25:36,856 [INFO] Found 1928 unique product URLs
+2026-12-22 12:37:24,374 [WARNING] No sizes found for https://uk.representclo.com/products/fragrance-discovery-kit-jet-black
+2026-12-22 12:44:41,659 [WARNING] No sizes found for https://uk.representclo.com/products/london-store-hoodie-jet-black
+2026-12-22 12:44:42,734 [WARNING] No sizes found for https://uk.representclo.com/products/london-store-t-shirt-flat-white
+2026-12-22 12:44:43,661 [WARNING] No sizes found for https://uk.representclo.com/products/london-store-t-shirt-jet-black
+2026-12-22 12:45:13,423 [WARNING] No sizes found for https://uk.representclo.com/products/manchester-store-hoodie-black
+2026-12-22 12:45:14,446 [WARNING] No sizes found for https://uk.representclo.com/products/manchester-store-hoodie-flat-white
+2026-12-22 12:45:15,450 [WARNING] No sizes found for https://uk.representclo.com/products/manchester-store-t-shirt-black
+2026-12-22 12:45:16,500 [WARNING] No sizes found for https://uk.representclo.com/products/manchester-store-t-shirt-flat-white
+2026-12-22 12:47:01,357 [WARNING] No sizes found for https://uk.representclo.com/products/owners-club-cafe-hat-antique-white
+2026-12-22 12:47:02,376 [WARNING] No sizes found for https://uk.representclo.com/products/owners-club-cafe-hat-black-coffee
+2026-12-22 12:47:03,352 [WARNING] No sizes found for https://uk.representclo.com/products/owners-club-cafe-hoodie-black-coffee
+2026-12-22 12:47:04,548 [WARNING] No sizes found for https://uk.representclo.com/products/owners-club-cafe-t-shirt-antique-white
+2026-12-22 12:47:05,519 [WARNING] No sizes found for https://uk.representclo.com/products/owners-club-cafe-t-shirt-black-coffee
+2026-12-22 12:50:49,373 [WARNING] No sizes found for https://uk.representclo.com/products/represent-owners-club-enamel-badges-multi
+2026-12-22 13:01:50,412 [WARNING] No sizes found for https://uk.representclo.com/products/three-dogs-jersey-jet-black
+2026-12-22 13:01:51,434 [WARNING] No sizes found for https://uk.representclo.com/products/three-dogs-jersey-mid-brown
+2026-12-22 13:03:22,378 [WARNING] No sizes found for https://uk.representclo.com/products/your-times-up-hoodie-vintage-grey-vintage-black
+2026-12-22 13:03:23,437 [WARNING] No sizes found for https://uk.representclo.com/products/your-times-up-t-shirt-vintage-grey-vintage-black
+2026-12-22 13:03:26,312 [INFO] Saved 11968 rows to outputs/Чудокаталог - 22.12.2026.csv
+2026-12-22 13:03:27,641 [INFO] Excel report saved to outputs/Чудокаталог - 22.12.2026.xlsx
+2026-12-22 13:03:27,641 [INFO] Done. Saved 11968 rows to outputs/Чудокаталог - 22.12.2026.csv and outputs/Чудокаталог - 22.12.2026.xlsx
